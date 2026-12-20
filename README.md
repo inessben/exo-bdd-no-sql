@@ -29,3 +29,4 @@ docker compose run --rm app npx tsx src/exercises/<fichier>.ts
 | # | Thème | Fichier |
 |---|-------|---------|
 | 1 | MongoDB : rechercher dans un document | `01-mongo-rechercher.ts` |
+| 2 | MongoDB : attention aux tableaux (`$elemMatch`) | `02-mongo-tableaux.ts` |
