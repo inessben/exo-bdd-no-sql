@@ -35,3 +35,4 @@ docker compose run --rm app npx tsx src/exercises/<fichier>.ts
 | 5 | Agrégation : filtrer et projeter | `05-agregation-filtrer-projeter.ts` |
 | 6 | Agrégation : chiffre d'affaires par catégorie | `06-agregation-ca-categorie.ts` |
 | 7 | Agrégation : top produits vendus | `07-agregation-top-produits.ts` |
+| 8 | Valkey : choisir une structure | `08-valkey-structures.ts` |
