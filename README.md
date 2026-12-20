@@ -37,3 +37,4 @@ docker compose run --rm app npx tsx src/exercises/<fichier>.ts
 | 7 | Agrégation : top produits vendus | `07-agregation-top-produits.ts` |
 | 8 | Valkey : choisir une structure | `08-valkey-structures.ts` |
 | 9 | Valkey : notification simple (Pub/Sub) | `09-valkey-pubsub.ts` |
+| 10 | Valkey : écrire et lire un Stream | `10-valkey-stream.ts` |

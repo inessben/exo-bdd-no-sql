@@ -10,7 +10,7 @@
 // | 6 | Mettre en cache une fiche produit complète   | String (JSON)    | lue en entier d'un coup, avec une expiration                |
 //
 // Le script ci-dessous met en œuvre chaque choix.
-import { GlideClient } from "@valkey/valkey-glide";
+import { GlideClient, TimeUnit } from "@valkey/valkey-glide";
 
 const valkey = await GlideClient.createClient({
   addresses: [{ host: process.env.VALKEY_HOST!, port: 6379 }],
@@ -71,7 +71,7 @@ await valkey.set(
     price: 1499,
     categories: [{ id: "computers", name: "Ordinateurs" }],
   }),
-  { expiry: { type: "EX", count: 60 } },
+  { expiry: { type: TimeUnit.Seconds, count: 60 } },
 );
 const cached = await valkey.get("cache:product:1");
 console.log("6. Cache produit :", JSON.parse(String(cached)), "TTL :", await valkey.ttl("cache:product:1"));
