@@ -33,3 +33,4 @@ docker compose run --rm app npx tsx src/exercises/<fichier>.ts
 | 3 | MongoDB : modifier un document imbriqué | `03-mongo-imbrique.ts` |
 | 4 | MongoDB : créer et utiliser un index (`explain`) | `04-mongo-index.ts` |
 | 5 | Agrégation : filtrer et projeter | `05-agregation-filtrer-projeter.ts` |
+| 6 | Agrégation : chiffre d'affaires par catégorie | `06-agregation-ca-categorie.ts` |
